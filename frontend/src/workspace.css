@@ -1,0 +1,41 @@
+.workspace-tabs { display: flex; gap: 6px; border-bottom: 1px solid #e0e6ef; margin: -10px 0 28px; }
+.workspace-tab { display: flex; align-items: center; gap: 9px; border-radius: 8px 8px 0 0; border-bottom: 3px solid transparent; background: transparent; color: #7b899c; padding: 13px 20px; font-size: 14px; }
+.workspace-tab.selected { color: #315fe9; border-bottom-color: #315fe9; background: #edf2ff; }
+.workspace-tab:focus-visible, .refund-ticket-link:focus-visible { outline: 3px solid #a9beff; outline-offset: 3px; }
+.tab-count { border-radius: 30px; background: #e7edf7; color: #6b7c94; padding: 2px 7px; font-size: 11px; line-height: 1.5; }
+.workspace-tab.selected .tab-count { background: #dce6ff; color: #315fe9; }
+.ticket-filters { padding-bottom: 10px; border-bottom: 1px solid #edf0f5; }
+.filter-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+.ticket-filters label { margin: 0; font-size: 11px; color: #728197; }
+.ticket-filters select { padding: 9px 8px; margin-top: 5px; font-size: 12px; }
+.ticket-filters .category-filter { margin-top: 10px; }
+.filter-summary { display: flex; justify-content: space-between; gap: 10px; align-items: center; min-height: 20px; margin-top: 12px; font-size: 11px; color: #8a97a9; }
+.filter-summary .link { font-size: 11px; }
+.refund-history { padding: 26px; }
+.refund-history .section-heading { margin-bottom: 10px; }
+.refund-description { margin-bottom: 26px; }
+.refund-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 18px; }
+.refund-card { min-width: 0; border: 1px solid #e5eaf2; border-radius: 12px; padding: 22px; background: #fff; overflow-wrap: anywhere; }
+.refund-card-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 20px; }
+.refund-reference { color: #8c9aaf; font-size: 10px; font-weight: 700; letter-spacing: .08em; }
+.refund-card h3 { margin-bottom: 7px; font-size: 18px; }
+.refund-customer { font-size: 12px; color: #74849b; margin-top: 12px; }
+.refund-customer strong { color: #43546e; }
+.refund-amount { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 18px 0; margin-top: 15px; border-top: 1px solid #eef1f6; }
+.refund-amount .muted { font-size: 12px; }
+.refund-amount strong { font-family: Manrope, sans-serif; color: #218360; font-size: 22px; letter-spacing: -.03em; }
+.refund-reason { color: #53647c; font-size: 13px; line-height: 1.6; white-space: pre-wrap; }
+.refund-reason span { display: block; color: #8b99ab; font-size: 11px; font-weight: 700; margin-bottom: 3px; }
+.refund-date { color: #8b99ab; font-size: 11px; margin-top: 16px; }
+.refund-ticket-link { display: flex; width: 100%; align-items: center; justify-content: space-between; margin-top: 18px; font-size: 12px; }
+.refund-empty { min-height: 280px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 10px; text-align: center; padding: 30px 15px; }
+.customer-form-panel { border-top: 1px solid #edf0f5; margin-top: 20px; padding-top: 16px; }
+.form-toggle { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; }
+.form-toggle:focus-visible { outline: 3px solid #a9beff; outline-offset: 3px; }
+.refund-form-description { margin-top: 14px; }
+.refund-warning { width: min(440px, calc(100% - 32px)); padding: 28px; color: #243449; border: 1px solid #ead9b8; border-radius: 16px; box-shadow: 0 20px 70px #17243b33; }
+.refund-warning::backdrop { background: #17243b80; }
+.refund-warning h2 { margin: 14px 0 10px; }
+.refund-warning p { margin-bottom: 22px; color: #536278; }
+.warning-icon { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: #fff3d6; color: #996000; font-size: 24px; font-weight: 800; }
+@media (max-width: 760px) { .workspace-tabs { margin-top: 0; } .workspace-tab { padding: 12px 16px; } .refund-history { padding: 20px; } .refund-grid { grid-template-columns: 1fr; } .refund-card { padding: 18px; } }

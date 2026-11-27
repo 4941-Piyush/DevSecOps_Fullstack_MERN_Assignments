@@ -1,0 +1,78 @@
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex: 0 0 auto;
+  width: max-content;
+  height: auto;
+  min-height: 26px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  line-height: 1.2;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.status-dot {
+  width: 6px;
+  height: 6px;
+  flex: 0 0 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.status-open { background: #edf2ff; color: #385ca2; }
+.status-in_progress { background: #fff5df; color: #8d631a; }
+.status-escalated { background: #fff0e9; color: #ad5830; }
+.status-resolved { background: #e9f8f2; color: #218360; }
+
+.conversation-head { align-items: flex-start; }
+.conversation-title { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.conversation-head > .pill { align-self: flex-start; margin-top: 2px; }
+.ticket > div:first-child { min-width: 0; overflow-wrap: anywhere; }
+.ticket > div:last-child { flex-shrink: 0; text-align: right; }
+.ticket small { text-transform: capitalize; }
+
+.message {
+  width: fit-content;
+  max-width: 90%;
+  padding: 16px 18px;
+  white-space: normal;
+  line-height: 1.65;
+}
+.message-meta {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+  margin-bottom: 9px;
+  font-size: 11px;
+  line-height: 1.5;
+  text-transform: none;
+}
+.message-sender { font-weight: 700; color: #66788f; }
+.message-meta time { color: #7c8b9f; }
+.message-text { white-space: pre-wrap; }
+.agent-reply { font-size: 14px; }
+.agent-reply > * + * { margin-top: 12px; }
+.agent-reply p { line-height: 1.65; white-space: pre-wrap; }
+.agent-reply strong { color: #253b58; font-weight: 700; }
+.agent-reply ul { padding-left: 19px; margin-bottom: 0; }
+.agent-reply li { padding-left: 2px; }
+.agent-reply li + li { margin-top: 5px; }
+.agent-reply code {
+  display: inline;
+  padding: 3px 6px;
+  border: 1px solid #dce4ef;
+  border-radius: 5px;
+  background: #fff;
+  font: 12px/1.8 Consolas, monospace;
+  overflow-wrap: anywhere;
+  box-decoration-break: clone;
+}
+
+@media (max-width: 760px) {
+  .conversation-head { gap: 10px; }
+  .message { max-width: 96%; padding: 12px 14px; }
+  .message-meta { font-size: 10px; }
+}
